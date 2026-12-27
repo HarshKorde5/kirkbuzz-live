@@ -1,0 +1,11 @@
+.venv/
+.env
+.env.*
+!.env.example
+*.db*
+*.sqlite*
+__pycache__/
+*.log
+*.pyc
+cloudflared
+.DS_Store

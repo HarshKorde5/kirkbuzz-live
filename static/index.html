@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101f35">
+<title>Krikbuzz Live · Mumbai vs Bengaluru</title>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/mark.svg"><link rel="manifest" href="/manifest.webmanifest">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><img src="/mark.svg" width="34" alt="">krikbuzz <em>LIVE</em></div>
+<button id="account">Sign in</button>
+</div></header>
+<main class="wrap">
+<div class="crumb"><span>DEMO SERIES &nbsp; / &nbsp; T5 CRICKET</span><span id="status" role="status">Connecting…</span></div>
+<section class="hero" aria-label="Scorecard">
+<div class="main-score">
+<div class="eyebrow" id="game">MUMBAI v BENGALURU</div>
+<h1 id="teams">Mumbai vs Bengaluru</h1>
+<div class="score"><strong id="score">–/–</strong><span id="overs">Loading…</span></div>
+<div class="chase" id="chase" aria-live="polite"></div>
+</div>
+<div class="strip"><span id="striptitle">This over</span><div id="chips"></div><b id="rate"></b></div>
+</section>
+<div class="grid">
+<aside>
+<section class="card pick">
+<div class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> PREDICT THE OVER</div>
+<h2 id="question">How many runs?</h2>
+<div id="buckets"><button data-pick="0-5">0–5</button><button data-pick="6-10">6–10</button><button data-pick="11+">11+</button></div>
+<p id="picknote" role="status">Exact +10 pts · Adjacent +3 pts</p>
+</section>
+<section class="card standings"><h2>Leaderboard</h2><small>All games · Top fans</small><ol id="board"></ol></section>
+</aside>
+<section class="card feed">
+<nav aria-label="Match views"><button data-view="balls" aria-pressed="true">Ball by ball</button><button data-view="chat">Fan chat</button><button data-view="ask">Ask the match</button></nav>
+<div id="balls" class="panel"><div id="delivery">Waiting for the first ball…</div></div>
+<div id="chat" class="panel padded" hidden>
+<small id="mod">Public chat · Be respectful</small><div id="messages" role="log"></div>
+<form id="talk"><input aria-label="Chat message" maxlength="300" required placeholder="Say something…"><button>Send</button></form></div>
+<div id="ask" class="panel padded" hidden>
+<h2>Ask about this game</h2><p>Answers use the recorded deliveries in the current game.</p>
+<div id="suggest"><button>Who is the top scorer?</button><button>Current run rate?</button><button>Last completed over?</button></div>
+<form id="query"><input aria-label="Question" maxlength="180" required placeholder="Ask a question…"><button>Ask</button></form>
+<div id="answer" role="status"></div>
+</div>
+</section>
+</div>
+<footer>KRiKBUZZ LIVE &nbsp; / &nbsp; Simulated cricket · Five overs per side</footer>
+</main>
+<dialog id="auth"><button id="close" aria-label="Close">×</button>
+<h2 id="welcome">Sign in</h2><p>Join the chat, ask questions and predict runs.</p>
+<form id="identity">
+<label id="display" hidden>Display name<input name="name" maxlength="36" autocomplete="nickname"></label>
+<label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+<label>Password<input type="password" name="password" required minlength="8" placeholder="At least 8 characters" autocomplete="current-password"></label>
+<div id="autherror" role="alert"></div><button id="submit">Sign in</button>
+</form><button id="switch">Create a free account</button></dialog>
+<div id="toast" hidden role="alert"></div>
+</body></html>
